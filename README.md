@@ -18,7 +18,7 @@ git commit -m "Initialize project from Gradle flake template"
 
 ```sh
 nix develop
-gradle init        # Create a Gradle project
+./gradlew run      # Run the hello-world app
 just build         # Build and run checks
 just test          # Run tests
 just clean         # Remove build outputs
